@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicación de Clima</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedorPrincipal">
+        
+        <div class="seccionBusqueda">
+            <div class="grupoInputBusqueda">
+                <input 
+                    type="text" 
+                    id="campoCiudad" 
+                    class="campoCiudad" 
+                    placeholder="Escribe una ciudad..."
+                    autocomplete="off"
+                >
+                <button id="botonBuscar" class="botonBuscar">
+                    <img src="/img/search.svg" alt="">
+                </button>
+            </div>
+        </div>
+
+        <div id="tarjetaClima" class="tarjetaClima oculta">
+            
+            <p id="textoCondicion" class="textoCondicion">
+                Parcialmente nublado
+            </p>
+
+            <div class="areaImagenClima">
+                <img id="imagenClima" class="imagenClima" src="" alt="Condición del clima">
+            </div>
+
+            <h1 id="temperaturaActual" class="temperaturaActual">
+                6°C
+            </h1>
+
+            <h2 id="nombreCiudad" class="nombreCiudad">
+                Huancayo
+            </h2>
+
+            <div class="grupoDetalles">
+                
+                <div class="detalleClima">
+                    <img id="iconoHumedad" class="iconoDetalle" src="/img/droplet-fill.svg" alt="Humedad">
+                    <div class="textoDetalle">
+                        <p id="porcentajeHumedad" class="valorDetalle">85%</p>
+                        <p class="etiquetaDetalle">Humedad</p>
+                    </div>
+                </div>
+
+                <div class="detalleClima">
+                    <img id="iconoViento" class="iconoDetalle" src="/img/wind.svg" alt="Viento">
+                    <div class="textoDetalle">
+                        <p id="velocidadViento" class="valorDetalle">4.3 km/h</p>
+                        <p class="etiquetaDetalle">Viento</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div id="indicadorCarga" class="indicadorCarga oculta">
+            <div class="puntosCarga"></div>
+            <p>Buscando clima...</p>
+        </div>
+
+        <div id="mensajeError" class="mensajeError oculta">
+            <p id="textoError">No se encontró la ciudad. Intenta de nuevo.</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
